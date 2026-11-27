@@ -840,6 +840,8 @@ a.tag:hover { border-color: var(--line-strong); color: var(--ink); }
 
 .hero-cover { margin-bottom: 64px; }
 .hero-cover .cover { aspect-ratio: 21 / 8; border: 1px solid var(--line); }
+.hero-cover .cover-photo { aspect-ratio: auto; max-width: 880px; margin-inline: auto; }
+.hero-cover .cover-photo img { height: auto; }
 .hero-cover .art-initials { font-size: clamp(4rem, 9vw, 7rem); }
 
 .project-layout {
@@ -1160,7 +1162,7 @@ a.tag:hover { border-color: var(--line-strong); color: var(--ink); }
   .process { grid-template-columns: 1fr 1fr; }
   .facts div { grid-template-columns: 1fr; gap: 2px; }
   .hero-cover { margin-bottom: 44px; }
-  .hero-cover .cover { aspect-ratio: 16 / 9; }
+  .hero-cover .cover-art { aspect-ratio: 16 / 9; }
   .challenge { grid-template-columns: 1fr; }
   .challenge > div + div { border-left: 0; border-top: 1px dashed var(--line-strong); }
   .figures.two { grid-template-columns: 1fr; }

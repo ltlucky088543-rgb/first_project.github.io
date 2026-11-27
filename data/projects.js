@@ -22,6 +22,7 @@
     hue         0–360, colour of the generated art
     links       { demo: "...", code: "...", video: "..." }
     problem     why you built it
+    features    list of what the finished project does
     goals       list of { text: "...", done: true/false, note: "optional" }
     log         the development log (see below)
     challenges  list of { problem: "...", solution: "..." }
@@ -38,6 +39,44 @@
   In body text, a blank line starts a new paragraph and lines starting with "- " become a list.
 */
 window.PROJECTS = [
+  {
+    id: "pencil-case",
+    featured: true,
+    title: "Pencil Case",
+    summary:
+      "A tower defense game where the towers are school supplies. Merge them to level up, fuse them into 158 different supplies, and survive 50 waves of homework.",
+    status: "Completed",
+    // start: "2026-??",          ← add the month you started
+    end: "2026-11",
+    // role: "Solo project",      ← say what you did (and what tools or help you used)
+    // hours: 0,                  ← rough total hours
+    tags: ["JavaScript", "HTML", "CSS", "Canvas", "Web Audio", "Game design"],
+    cover: "images/pencil-case/cover.jpg",
+    coverAlt: "Pencil Case gameplay: pencils and a glue bottle next to a winding path on graph paper while homework scribbles move along it",
+    links: {
+      demo: "https://ltlucky088543-rgb.github.io/pencil-case/",
+      code: "https://github.com/ltlucky088543-rgb/pencil-case",
+    },
+
+    features: [
+      "Five schools to choose from, from Elementary (easy) to Graduate School (impossible), each with its own house rules. Beating Graduate School unlocks a secret sixth school, the Doctorate.",
+      "Ten maps with different layouts, including double paths, a path that crosses itself, obstacles and bonus spots, all tuned to be about equally hard.",
+      "Ten basic supplies to buy. Merge two of the same level to level up, or fuse different ones into new supplies: 158 in total, up to secret legendaries and mythics, with a recipe book that hints at the secrets.",
+      "Mechanics that reward timing, like merge shockwaves and wet paint that splashes onto nearby homework.",
+      "Six recess mini games between exams, which can also be played on their own.",
+      "Synthesized sound effects and keyboard shortcuts.",
+      "Game rules kept separate from the drawing code, so bots can play full games without a screen. A balance page uses them to compare how strong each supply and strategy is.",
+    ],
+
+    // Still to write, in your own words (see the examples below for the format):
+    // problem: `Why did you make this game?`,
+    // goals: [ ... ],
+    // log: [ ... ],          ← dated entries: Plan, Design, Build, Test, Fix, Reflect
+    // challenges: [ ... ],
+    // learned: [ ... ],
+    // next: [ ... ],
+  },
+
   {
     id: "focus-timer",
     example: true,

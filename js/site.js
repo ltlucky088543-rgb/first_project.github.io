@@ -170,7 +170,7 @@
 
   function cover(p) {
     if (p.cover) {
-      return `<div class="cover"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt || `Screenshot of ${p.title}`)}" loading="lazy"></div>`;
+      return `<div class="cover cover-photo"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt || `Screenshot of ${p.title}`)}" loading="lazy"></div>`;
     }
     return `<div class="cover cover-art" style="--h:${hueFor(p)}" aria-hidden="true">
       <span class="art-label">${esc((p.tags || []).slice(0, 3).join(" · "))}</span>
@@ -198,8 +198,8 @@
         <p>${esc(p.summary)}</p>
         ${tagList(p, false)}
         <div class="card-foot">
-          <span class="mono-muted">${plural(entries, "log entry", "log entries")}${p.hours ? ` · ${esc(p.hours)} h` : ""}</span>
-          <span class="card-cta">Read the dev log ${ICON.arrow}</span>
+          <span class="mono-muted">${[entries ? plural(entries, "log entry", "log entries") : "", p.hours ? `${esc(p.hours)} h` : ""].filter(Boolean).join(" · ")}</span>
+          <span class="card-cta">${entries ? "Read the dev log" : "See the project"} ${ICON.arrow}</span>
         </div>
       </div>
     </article>`;
@@ -498,6 +498,7 @@
     const p = PROJECTS[index];
     document.title = `${p.title} · ${SITE.name}`;
     const log = sortedLog(p);
+    const features = p.features || [];
     const goals = p.goals || [];
     const challenges = p.challenges || [];
     const learned = p.learned || [];
@@ -515,6 +516,7 @@
 
     const sections = [];
     if (p.problem) sections.push({ id: "problem", title: "The problem", html: `<div class="prose">${md(p.problem)}</div>` });
+    if (features.length) sections.push({ id: "features", title: "What it does", html: `<div class="prose"><ul>${features.map((f) => `<li>${inline(f)}</li>`).join("")}</ul></div>` });
     if (goals.length) sections.push({ id: "goals", title: "Goals", html: `<ul class="checklist">${goals.map(goalHtml).join("")}</ul>` });
     if (log.length) {
       sections.push({

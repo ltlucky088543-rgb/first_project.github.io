@@ -45,6 +45,7 @@ To add a project, copy a whole block, from its `{` to its closing `},`, then cha
 - `id`: a short name for the link, letters and dashes only (`"weather-app"`)
 - `start` / `end`: `"2025-09"`. Leave out `end` while you're still working on it.
 - `problem`: why you built it
+- `features`: what the finished project does
 - `goals`: what you set out to do. Mark each one `done: true` or `done: false`.
 - `log`: the development log
 - `challenges`, `learned`, `next`

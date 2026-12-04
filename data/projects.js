@@ -40,6 +40,44 @@
 */
 window.PROJECTS = [
   {
+    id: "skyhop-obby",
+    featured: true,
+    title: "Skyhop Obby",
+    summary:
+      "A 3D obstacle course in the browser. Hop across 20 floating stages of lava, lasers, crushers and wind, on four difficulty levels from Normal to Nightmare.",
+    status: "Completed",
+    // start: "2026-??",          ← add the month you started
+    end: "2026-12",
+    // role: "Solo project",      ← say what you did (and what tools or help you used)
+    // hours: 0,                  ← rough total hours
+    tags: ["JavaScript", "three.js", "WebGL", "HTML", "CSS", "Game design"],
+    cover: "images/skyhop-obby/cover.jpg",
+    coverAlt: "Skyhop Obby gameplay: a blue character on a green starting platform in the sky, with floating stages and a lava floor ahead",
+    links: {
+      demo: "https://ltlucky088543-rgb.github.io/3D-obby/",
+      code: "https://github.com/ltlucky088543-rgb/3D-obby",
+    },
+
+    features: [
+      "20 stages, each built around its own idea, such as Hot Floor, Laser Hall, Wind Tunnel, Crusher Alley and Lava Tide, ending with the Grand Gauntlet and Sky Spiral.",
+      "Obstacles include lava, lasers, crushers, crumbling and blinking platforms, ice, wind, conveyor belts, spinners and pendulums.",
+      "Four difficulty levels. Harder levels add traps, shrink platforms, speed up the timing and space checkpoints further apart: every second stage on Insane, every fifth on Nightmare.",
+      "Forgiving jump controls (\"coyote time\" and jump buffering), with less help on harder levels.",
+      "A timer, death counter and best time, saved in the browser, plus a choice of character colours.",
+      "Keyboard and mouse controls on a computer, and touch controls on a phone (left thumb to move, right thumb to look, a jump button).",
+      "3D graphics drawn with three.js, with shadows and fog.",
+    ],
+
+    // Still to write, in your own words (see the examples below for the format):
+    // problem: `Why did you make this game?`,
+    // goals: [ ... ],
+    // log: [ ... ],          ← dated entries: Plan, Design, Build, Test, Fix, Reflect
+    // challenges: [ ... ],
+    // learned: [ ... ],
+    // next: [ ... ],
+  },
+
+  {
     id: "pencil-case",
     featured: true,
     title: "Pencil Case",
